@@ -1,0 +1,3 @@
+Welcome to the goodbye wiki!
+不定期更新……
+
